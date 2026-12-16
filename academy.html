@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Академия – EXUVIA</title>
+    <link rel="stylesheet" href="css/academy.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="site-header__grid">
+            <a class="site-logo" href="index.html#home" aria-label="EXUVIA – главная">EXUVIA</a>
+            <nav class="site-nav" aria-label="Главная навигация">
+                <a href="index.html#catalog"><span class="site-nav__label">Каталог</span></a>
+                <a href="academy.html" aria-current="page"><span class="site-nav__label">Академия</span></a>
+                <a href="collection.html"><span class="site-nav__label">Моя коллекция</span></a>
+                <a href="about.html"><span class="site-nav__label">О нас</span></a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="academy-page">
+        <section class="academy-intro glass-panel" aria-labelledby="academy-title">
+            <div class="academy-intro__text">
+                <h1 id="academy-title">Академия</h1>
+                <p>Откройте тайны природы, изучите коллекционные экспонаты и повышайте свой научный ранг.</p>
+            </div>
+
+            <div class="rank" role="group" aria-label="Прогресс обучения">
+                <div class="rank__label">
+                    <img class="rank__icon" src="images/observer.png" alt="">
+                    <span>Наблюдатель</span>
+                </div>
+                <div class="rank__track" role="progressbar" aria-label="Пройденные уроки" aria-valuemin="0" aria-valuemax="12" aria-valuenow="0">
+                    <span class="rank__fill"></span>
+                </div>
+                <div class="rank__bottom">
+                    <span>Следующий ранг: Натуралист</span>
+                    <span>0/12</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="materials-summary glass-panel" aria-labelledby="materials-title">
+            <h2 id="materials-title">Учебные материалы</h2>
+            <p>12 уроков</p>
+        </section>
+
+        <div class="materials-panel glass-panel">
+            <section class="lesson-group" aria-labelledby="frames-title">
+                <h3 id="frames-title">Рамки</h3>
+                <div class="lessons-grid">
+                    <article class="lesson-card" id="lesson-1">
+                        <img class="lesson-card__image" src="images/lesson1.gif" alt="">
+                        <div class="lesson-card__content">
+                            <p class="lesson-card__number">Урок 1</p>
+                            <h4>Жизненный цикл бабочки</h4>
+                            <p class="lesson-card__topic">ЦИКЛ</p>
+                        </div>
+                        <a class="lesson-card__link" href="#lesson-1" aria-label="Изучить урок 1: Жизненный цикл бабочки">Изучить</a>
+                    </article>
+                    <article class="lesson-card" id="lesson-2">
+                        <img class="lesson-card__image" src="images/lesson2.gif" alt="">
+                        <div class="lesson-card__content">
+                            <p class="lesson-card__number">Урок 2</p>
+                            <h4>Как расправляют бабочек?</h4>
+                            <p class="lesson-card__topic">БАБОЧКИ</p>
+                        </div>
+                        <a class="lesson-card__link" href="#lesson-2" aria-label="Изучить урок 2: Как расправляют бабочек">Изучить</a>
+                    </article>
+                    <article class="lesson-card" id="lesson-3">
+                        <img class="lesson-card__image" src="images/lesson3.gif" alt="">
+                        <div class="lesson-card__content">
+                            <p class="lesson-card__number">Урок 3</p>
+                            <h4>Бабочки в рамках</h4>
+                            <p class="lesson-card__topic">РАМКИ</p>
+                        </div>
+                        <a class="lesson-card__link" href="#lesson-3" aria-label="Изучить урок 3: Бабочки в рамках">Изучить</a>
+                    </article>
+                </div>
+            </section>
+
+            <section class="lesson-group" aria-labelledby="exuviae-title">
+                <h3 id="exuviae-title">Экзувии</h3>
+                <div class="lessons-grid">
+                    <article class="lesson-card" id="lesson-4">
+                        <img class="lesson-card__image" src="images/lesson4.gif" alt="">
+                        <div class="lesson-card__content">
+                            <p class="lesson-card__number">Урок 4</p>
+                            <h4>Жуки и их строение</h4>
+                            <p class="lesson-card__topic">СТРОЕНИЕ</p>
+                        </div>
+                        <a class="lesson-card__link" href="#lesson-4" aria-label="Изучить урок 4: Жуки и их строение">Изучить</a>
+                    </article>
+                    <article class="lesson-card" id="lesson-5">
+                        <img class="lesson-card__image" src="images/lesson5.gif" alt="">
+                        <div class="lesson-card__content">
+                            <p class="lesson-card__number">Урок 5</p>
+                            <h4>Пауки и скорпионы</h4>
+                            <p class="lesson-card__topic">ПАУКООБРАЗНЫЕ</p>
+                        </div>
+                        <a class="lesson-card__link" href="#lesson-5" aria-label="Изучить урок 5: Пауки и скорпионы">Изучить</a>
+                    </article>
+                    <article class="lesson-card" id="lesson-6">
+                        <img class="lesson-card__image" src="images/lesson6.gif" alt="">
+                        <div class="lesson-card__content">
+                            <p class="lesson-card__number">Урок 6</p>
+                            <h4>Экзувии и линька</h4>
+                            <p class="lesson-card__topic">ЭКЗУВИИ</p>
+                        </div>
+                        <a class="lesson-card__link" href="#lesson-6" aria-label="Изучить урок 6: Экзувии и линька">Изучить</a>
+                    </article>
+                </div>
+            </section>
+
+            <section class="lesson-group" aria-labelledby="cocoons-title">
+                <h3 id="cocoons-title">Коконы и куколки</h3>
+                <div class="lessons-grid">
+                    <article class="lesson-card" id="lesson-7">
+                        <img class="lesson-card__image" src="images/lesson7.gif" alt="">
+                        <div class="lesson-card__content">
+                            <p class="lesson-card__number">Урок 7</p>
+                            <h4>Хранение экзувий</h4>
+                            <p class="lesson-card__topic">ХРАНЕНИЕ</p>
+                        </div>
+                        <a class="lesson-card__link" href="#lesson-7" aria-label="Изучить урок 7: Хранение экзувий">Изучить</a>
+                    </article>
+                    <article class="lesson-card" id="lesson-8">
+                        <img class="lesson-card__image" src="images/lesson8.gif" alt="">
+                        <div class="lesson-card__content">
+                            <p class="lesson-card__number">Урок 8</p>
+                            <h4>Коконы и куколки</h4>
+                            <p class="lesson-card__topic">КОКОНЫ</p>
+                        </div>
+                        <a class="lesson-card__link" href="#lesson-8" aria-label="Изучить урок 8: Коконы и куколки">Изучить</a>
+                    </article>
+                    <article class="lesson-card" id="lesson-9">
+                        <img class="lesson-card__image" src="images/lesson9.gif" alt="">
+                        <div class="lesson-card__content">
+                            <p class="lesson-card__number">Урок 9</p>
+                            <h4>Этика коллекционирования</h4>
+                            <p class="lesson-card__topic">ЭТИКА</p>
+                        </div>
+                        <a class="lesson-card__link" href="#lesson-9" aria-label="Изучить урок 9: Этика коллекционирования">Изучить</a>
+                    </article>
+                </div>
+            </section>
+
+            <section class="lesson-group" aria-labelledby="fossils-title">
+                <h3 id="fossils-title">Окаменелости и янтарь</h3>
+                <div class="lessons-grid">
+                    <article class="lesson-card" id="lesson-10">
+                        <img class="lesson-card__image" src="images/lesson10.gif" alt="">
+                        <div class="lesson-card__content">
+                            <p class="lesson-card__number">Урок 10</p>
+                            <h4>Оформление коллекции</h4>
+                            <p class="lesson-card__topic">ОФОРМЛЕНИЕ</p>
+                        </div>
+                        <a class="lesson-card__link" href="#lesson-10" aria-label="Изучить урок 10: Оформление коллекции">Изучить</a>
+                    </article>
+                    <article class="lesson-card" id="lesson-11">
+                        <img class="lesson-card__image" src="images/lesson11.gif" alt="">
+                        <div class="lesson-card__content">
+                            <p class="lesson-card__number">Урок 11</p>
+                            <h4>Янтарь и инклюзы</h4>
+                            <p class="lesson-card__topic">ЯНТАРЬ</p>
+                        </div>
+                        <a class="lesson-card__link" href="#lesson-11" aria-label="Изучить урок 11: Янтарь и инклюзы">Изучить</a>
+                    </article>
+                    <article class="lesson-card" id="lesson-12">
+                        <img class="lesson-card__image" src="images/lesson12.gif" alt="">
+                        <div class="lesson-card__content">
+                            <p class="lesson-card__number">Урок 12</p>
+                            <h4>Окаменелости</h4>
+                            <p class="lesson-card__topic">ОКАМЕНЕЛОСТИ</p>
+                        </div>
+                        <a class="lesson-card__link" href="#lesson-12" aria-label="Изучить урок 12: Окаменелости">Изучить</a>
+                    </article>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="site-footer__waves" aria-hidden="true">
+            <img src="images/EXUVIA_Frame_2_waves.apng" alt="">
+        </div>
+        <div class="site-footer__grid">
+            <div class="site-footer__contacts">
+                <a class="site-footer__brand" href="index.html#home">EXUVIA</a>
+                <h2>Контактная информация</h2>
+                <p>Телефон: <a href="tel:+79992079669">+7 (999) 207-96-69</a></p>
+                <p>Электронная почта: <a class="site-footer__email" href="mailto:exuvia@gmail.com">exuvia@gmail.com</a></p>
+            </div>
+            <nav class="site-footer__nav" aria-label="Навигация внизу страницы">
+                <h2>Навигация</h2>
+                <div class="site-footer__links">
+                    <a href="index.html#catalog">Каталог</a>
+                    <a href="academy.html" aria-current="page">Академия</a>
+                    <a href="collection.html">Моя коллекция</a>
+                    <a href="about.html">О нас</a>
+                </div>
+            </nav>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#FFFAF5">
+  <title>Оформление заказа – EXUVIA</title>
+  <link rel="stylesheet" href="vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="css/checkout.css">
+</head>
+<body>
+  <div class="page_shell">
+
+  <div class="checkout-bg-blobs" aria-hidden="true">
+
+    <span class="checkout-blob blob-0"></span>
+    <span class="checkout-blob blob-1"></span>
+    <span class="checkout-blob blob-2"></span>
+  </div>
+  <header class="header sticky-top">
+
+    <nav aria-label="Главная навигация">
+      <div class="container checkout-container header_inner">
+        <a class="logo navbar-brand" href="index.html" aria-label="EXUVIA – на главную">EXUVIA</a>
+        <ul class="checkout-nav">
+          <li class="nav-item"><a class="nav-link nav_link" href="index.html#catalog"><span class="nav_label">Каталог</span></a></li>
+          <li class="nav-item"><a class="nav-link nav_link" href="academy.html"><span class="nav_label">Академия</span></a></li>
+          <li class="nav-item"><a class="nav-link nav_link" href="collection.html"><span class="nav_label">Моя коллекция</span></a></li>
+          <li class="nav-item"><a class="nav-link nav_link" href="about.html"><span class="nav_label">О нас</span></a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main class="checkout-main">
+    <div class="container checkout-container">
+      <div class="checkout-top d-flex justify-content-between align-items-start gap-3">
+        <h1>Оформление заказа</h1>
+        <a class="checkout-close" href="index.html#catalog" aria-label="Вернуться в каталог">&times;</a>
+      </div>
+      <hr class="checkout-divider">
+
+
+      <form id="order-form" action="payment-success.html" method="get" autocomplete="off">
+        <div class="row gx-lg-5 gy-5 checkout-grid">
+          <div class="col-12 col-lg-6">
+
+            <section class="form-section mb-4" aria-labelledby="contact-heading">
+              <h2 id="contact-heading">Контактные данные</h2>
+              <div class="fields-stack vstack gap-2">
+                <div class="field-group">
+                  <label class="visually-hidden" for="customer-name">Ваше имя</label>
+                  <input class="form-control checkout-input" id="customer-name" type="text" placeholder="Ваше имя" autocomplete="name" required>
+                </div>
+                <div class="field-group">
+                  <label class="visually-hidden" for="customer-phone">Номер телефона</label>
+                  <input class="form-control checkout-input" id="customer-phone" type="tel" placeholder="Номер телефона" autocomplete="tel" required>
+                </div>
+                <div class="field-group">
+                  <label class="visually-hidden" for="customer-email">Электронная почта</label>
+                  <input class="form-control checkout-input" id="customer-email" type="text" inputmode="email" placeholder="Электронная почта" autocomplete="email" required>
+                </div>
+              </div>
+            </section>
+
+
+            <section class="form-section delivery-section" aria-labelledby="delivery-heading">
+              <h2 id="delivery-heading">Доставка</h2>
+              <div class="field-group">
+                <label class="visually-hidden" for="delivery-address">Адрес доставки</label>
+                <input class="form-control checkout-input" id="delivery-address" type="text" placeholder="Адрес доставки" autocomplete="address-line1" required>
+              </div>
+            </section>
+
+          </div>
+
+          <div class="col-12 col-lg-6">
+
+            <section class="form-section card-section" aria-labelledby="payment-heading">
+              <h2 id="payment-heading">Учебная оплата банковской картой</h2>
+              <p>Введите вымышленные данные карты.</p>
+              <div class="card-number-wrap">
+                <label class="floating-mini-label" for="card-number">Номер карты</label>
+                <input class="form-control checkout-input card-number-input" id="card-number" type="text"
+                       inputmode="numeric" placeholder="0000 0000 0000 0000" autocomplete="off" required>
+              </div>
+              <div class="row g-2 mt-0 mb-2">
+                <div class="col-6">
+                  <div class="small-field-wrap">
+                    <span class="floating-mini-label" id="expiry-label">Срок действия</span>
+                    <div class="expiry-box" role="group" aria-labelledby="expiry-label">
+                      <label class="visually-hidden" for="card-expiry-month">Месяц окончания действия карты</label>
+                      <input class="expiry-part" id="card-expiry-month" type="text" inputmode="numeric" placeholder="ММ" autocomplete="off" required>
+                      <span class="expiry-separator" aria-hidden="true">/</span>
+                      <label class="visually-hidden" for="card-expiry-year">Год окончания действия карты</label>
+                      <input class="expiry-part" id="card-expiry-year" type="text" inputmode="numeric" placeholder="ГГ" autocomplete="off" required>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-6">
+                  <div class="small-field-wrap">
+                    <label class="floating-mini-label" for="card-cvv">CVV / CVC</label>
+                    <input class="form-control checkout-input small-field" id="card-cvv" type="text" inputmode="numeric"
+                           placeholder="000" autocomplete="off" required>
+                  </div>
+                </div>
+              </div>
+              <div class="field-group card-holder-group">
+                <label class="visually-hidden" for="card-holder">Имя владельца карты</label>
+                <input class="form-control checkout-input" id="card-holder" type="text" placeholder="Имя владельца карты" autocomplete="off" required>
+              </div>
+            </section>
+
+
+            <section class="form-section order-section" aria-labelledby="order-heading">
+              <h2 id="order-heading">Ваш заказ</h2>
+              <div class="order-line">
+                <span>Морфо Пелеида</span>
+                <span class="order-type">Экспонат EXUVIA</span>
+                <span class="order-price">4 500 ₽</span>
+              </div>
+              <hr class="order-divider">
+              <div class="order-line order-total">
+                <strong>Итого</strong><span></span><strong>4 500 ₽</strong>
+              </div>
+              <button class="glow-button checkout-submit w-100" type="submit"><span>Оплатить заказ</span></button>
+            </section>
+          </div>
+        </div>
+      </form>
+    </div>
+  </main>
+
+    <footer class="exuvia_footer" aria-label="Информация EXUVIA">
+
+
+        <div class="footer_waves">
+            <img src="images/EXUVIA_Frame_2_waves.apng" alt="">
+        </div>
+
+
+        <div class="footer_content container checkout-container">
+            <div class="row gx-5 gy-4">
+
+            <div class="footer_contacts col-12 col-lg-6">
+                <a class="footer_logo" href="index.html">EXUVIA</a>
+
+                <h3>Контактная информация</h3>
+
+                <p>
+                    Телефон:
+                    <a href="tel:+79992079669">+7 (999) 207-96-69</a>
+                </p>
+
+                <p>
+                    Электронная почта:
+                    <a class="footer_email" href="mailto:exuvia@gmail.com">
+                        exuvia@gmail.com
+                    </a>
+                </p>
+            </div>
+
+            <nav class="footer_navigation col-12 col-lg-6">
+                <h3>Навигация</h3>
+
+                <div class="footer_links">
+                    <a href="index.html#catalog">Каталог</a>
+                    <a href="academy.html">Академия</a>
+                    <a href="collection.html">Моя коллекция</a>
+                    <a href="about.html">О нас</a>
+                </div>
+            </nav>
+
+            </div>
+        </div>
+    </footer>
+
+  </div>
+
+</body>
+</html>
